@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-25",
   "telegram": "https://t.me/affarialvoloo",
   "offers": [
     {
       "title": "LOOKFANTASTIC | Cosmetici e Profumi su oltre 700 marchi",
       "description": "LOOKFANTASTIC | Cosmetici e Profumi su oltre 700 marchi",
-      "icon": "https://www.google.com/s2/favicons?domain=lookfantastic.it&sz=128",
+      "icon": "https://www.google.com/s2/favicons?domain=www.lookfantastic.it&sz=128",
       "url": "https://lookfantastic-it.mpic.link/6970781",
       "category": "beauty",
       "brand": "LOOKFANTASTIC IT"
@@ -17,14 +17,6 @@
       "url": "https://camicissima-it.mpic.link/6926453",
       "category": "altro",
       "brand": "Camicissima IT"
-    },
-    {
-      "title": "Scarpe, Abbigliamento e Accessori  | Foot Locker Italy",
-      "description": "Scarpe, Abbigliamento e Accessori  | Foot Locker Italy",
-      "icon": "https://www.google.com/s2/favicons?domain=www.footlocker.it&sz=128",
-      "url": "https://footlocker.mpic.link/6926456",
-      "category": "moda",
-      "brand": "Footlocker"
     },
     {
       "title": "Abbigliamento di lusso e accessori uomo, donna e bambino",
@@ -71,6 +63,17 @@
       "url": "https://pc-componentes-it.mpic.link/6317246",
       "category": "tech",
       "brand": "Pc Componentes IT"
+    },
+    {
+      "title": "Scarpe, Abbigliamento e Accessori  | Foot Locker Italy",
+      "description": "Scarpe, Abbigliamento e Accessori  | Foot Locker Italy",
+      "icon": "https://www.google.com/s2/favicons?domain=www.footlocker.it&sz=128",
+      "url": "https://footlocker.mpic.link/6926456",
+      "category": "moda",
+      "brand": "Footlocker",
+      "promo": {
+        "title": "Promozione black friday"
+      }
     },
     {
       "title": "Abbigliamento neonato, bambino e premaman | Prénatal",
