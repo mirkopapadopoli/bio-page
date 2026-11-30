@@ -1,15 +1,7 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-11-30",
   "telegram": "https://t.me/affarialvoloo",
   "offers": [
-    {
-      "title": "LOOKFANTASTIC | Cosmetici e Profumi su oltre 700 marchi",
-      "description": "LOOKFANTASTIC | Cosmetici e Profumi su oltre 700 marchi",
-      "icon": "https://www.google.com/s2/favicons?domain=www.lookfantastic.it&sz=128",
-      "url": "https://lookfantastic-it.mpic.link/6970781",
-      "category": "beauty",
-      "brand": "LOOKFANTASTIC IT"
-    },
     {
       "title": "Camicissima - Sito Ufficiale  | Camicissima",
       "description": "Camicissima - Sito Ufficiale  | Camicissima",
@@ -17,6 +9,14 @@
       "url": "https://camicissima-it.mpic.link/6926453",
       "category": "altro",
       "brand": "Camicissima IT"
+    },
+    {
+      "title": "LOOKFANTASTIC | Cosmetici e Profumi su oltre 700 marchi",
+      "description": "LOOKFANTASTIC | Cosmetici e Profumi su oltre 700 marchi",
+      "icon": "https://www.google.com/s2/favicons?domain=www.lookfantastic.it&sz=128",
+      "url": "https://lookfantastic-it.mpic.link/6970781",
+      "category": "beauty",
+      "brand": "LOOKFANTASTIC IT"
     },
     {
       "title": "Abbigliamento di lusso e accessori uomo, donna e bambino",
@@ -39,6 +39,14 @@
         "detail": "Sconto 15% su tutti i prodotti tranne i bundle",
         "until": "2026-11-30"
       }
+    },
+    {
+      "title": "Home - Parmigiano Reggiano shop online\n – Shop Parmigiano Reggiano",
+      "description": "Home - Parmigiano Reggiano shop online\n – Shop Parmigiano Reggiano",
+      "icon": "https://www.google.com/s2/favicons?domain=shop.parmigianoreggiano.com&sz=128",
+      "url": "https://parmigiano-reggiano.mpic.link/6926392",
+      "category": "altro",
+      "brand": "Parmigiano Reggiano"
     },
     {
       "title": "TheFork - Prenota nei migliori ristoranti d'Italia",
@@ -227,17 +235,9 @@
       "brand": "New Balance IT"
     },
     {
-      "title": "Home - Parmigiano Reggiano shop online\n – Shop Parmigiano Reggiano",
-      "description": "Home - Parmigiano Reggiano shop online\n – Shop Parmigiano Reggiano",
-      "icon": "https://www.google.com/s2/favicons?domain=shop.parmigianoreggiano.com&sz=128",
-      "url": "https://parmigiano-reggiano.mpic.link/6926392",
-      "category": "altro",
-      "brand": "Parmigiano Reggiano"
-    },
-    {
       "title": "adidas IT NEW",
       "description": "adidas IT NEW",
-      "icon": "https://www.google.com/s2/favicons?domain=adidas.it&sz=128",
+      "icon": "https://www.google.com/s2/favicons?domain=www.adidas.it&sz=128",
       "url": "https://adidas-it-new.mpic.link/6926386",
       "category": "altro",
       "brand": "adidas IT NEW"
@@ -253,7 +253,7 @@
     {
       "title": "Franco Panini Scuola - Prodotti per la scuola e il tempo libero",
       "description": "Franco Panini Scuola - Prodotti per la scuola e il tempo libero",
-      "icon": "https://www.google.com/s2/favicons?domain=scuola.francopanini.it&sz=128",
+      "icon": "https://www.google.com/s2/favicons?domain=panini-shop.mpic.link&sz=128",
       "url": "https://panini-shop.mpic.link/6510743",
       "category": "altro",
       "brand": "Panini Shop"
@@ -269,7 +269,7 @@
     {
       "title": "Franco Panini Scuola - Prodotti per la scuola e il tempo libero",
       "description": "Franco Panini Scuola - Prodotti per la scuola e il tempo libero",
-      "icon": "https://www.google.com/s2/favicons?domain=scuola.francopanini.it&sz=128",
+      "icon": "https://www.google.com/s2/favicons?domain=panini-shop.mpic.link&sz=128",
       "url": "https://panini-shop.mpic.link/6500761",
       "category": "altro",
       "brand": "Panini Shop"
@@ -381,7 +381,7 @@
     {
       "title": "Make up occhi, viso e labbra e cura della pelle | KIKO",
       "description": "Make up occhi, viso e labbra e cura della pelle | KIKO",
-      "icon": "https://www.google.com/s2/favicons?domain=kikocosmetics.com&sz=128",
+      "icon": "https://www.google.com/s2/favicons?domain=www.kikocosmetics.com&sz=128",
       "url": "https://kiko-milano-it.mpic.link/6321606",
       "category": "beauty",
       "brand": "KIKO MILANO IT"
