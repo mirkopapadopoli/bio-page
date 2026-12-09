@@ -45,6 +45,13 @@ const CONFIG = {
             title: "Link in Evidenza",
             links: [
                 {
+                    title: "Libernovo",
+                    description: "Sedie ergonomiche per lavorare meglio",
+                    icon: "https://www.google.com/s2/favicons?domain=libernovo.com&sz=128",
+                    url: "https://it.libernovo.com/?ref=Mirko",
+                    style: "default"
+                },
+                {
                     title: "🔥 Tutte le Offerte",
                     description: "Le migliori offerte selezionate in un'unica pagina",
                     icon: "fas fa-tags",
