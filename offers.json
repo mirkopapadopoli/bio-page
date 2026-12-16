@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "telegram": "https://t.me/affarialvoloo",
   "offers": [
     {
@@ -9,6 +9,18 @@
       "url": "https://parmigiano-reggiano.mpic.link/6926392",
       "category": "altro",
       "brand": "Parmigiano Reggiano"
+    },
+    {
+      "title": "LOOKFANTASTIC | Cosmetici e Profumi su oltre 700 marchi",
+      "description": "LOOKFANTASTIC | Cosmetici e Profumi su oltre 700 marchi",
+      "icon": "https://www.google.com/s2/favicons?domain=www.lookfantastic.it&sz=128",
+      "url": "https://lookfantastic-it.mpic.link/6970781",
+      "category": "beauty",
+      "brand": "LOOKFANTASTIC IT",
+      "promo": {
+        "title": "COD: SALELF fino al -30%",
+        "until": "2026-12-31"
+      }
     },
     {
       "title": "SharkNinja Italia | Elettrodomestici, pulizia, la bellezza e non solo",
@@ -97,14 +109,6 @@
         "title": "-15% con codice",
         "detail": "15% di sconto sull'intero ordine Nessun requisito minimo per l'acquisto"
       }
-    },
-    {
-      "title": "LOOKFANTASTIC | Cosmetici e Profumi su oltre 700 marchi",
-      "description": "LOOKFANTASTIC | Cosmetici e Profumi su oltre 700 marchi",
-      "icon": "https://www.google.com/s2/favicons?domain=www.lookfantastic.it&sz=128",
-      "url": "https://lookfantastic-it.mpic.link/6970781",
-      "category": "beauty",
-      "brand": "LOOKFANTASTIC IT"
     },
     {
       "title": "Audible | Höre Hörbücher, Hörspiele und Podcasts jederzeit",
