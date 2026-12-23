@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "telegram": "https://t.me/affarialvoloo",
   "offers": [
-    {
-      "title": "Home - Parmigiano Reggiano shop online\n – Shop Parmigiano Reggiano",
-      "description": "Home - Parmigiano Reggiano shop online\n – Shop Parmigiano Reggiano",
-      "icon": "https://www.google.com/s2/favicons?domain=shop.parmigianoreggiano.com&sz=128",
-      "url": "https://parmigiano-reggiano.mpic.link/6926392",
-      "category": "altro",
-      "brand": "Parmigiano Reggiano"
-    },
     {
       "title": "LOOKFANTASTIC | Cosmetici e Profumi su oltre 700 marchi",
       "description": "LOOKFANTASTIC | Cosmetici e Profumi su oltre 700 marchi",
@@ -35,6 +27,14 @@
         "detail": "Sconto 15% su tutti i prodotti tranne i bundle",
         "until": "2026-12-31"
       }
+    },
+    {
+      "title": "Home - Parmigiano Reggiano shop online\n – Shop Parmigiano Reggiano",
+      "description": "Home - Parmigiano Reggiano shop online\n – Shop Parmigiano Reggiano",
+      "icon": "https://www.google.com/s2/favicons?domain=shop.parmigianoreggiano.com&sz=128",
+      "url": "https://parmigiano-reggiano.mpic.link/6926392",
+      "category": "altro",
+      "brand": "Parmigiano Reggiano"
     },
     {
       "title": "TheFork - Prenota nei migliori ristoranti d'Italia",
